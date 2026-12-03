@@ -9,6 +9,12 @@ html {
 }
 
 body {
+  /* Fill short pages while allowing long pages to grow naturally. */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+
   /* Set via _themes.scss */
   color: var(--global-text-color);
   background-color: var(--global-bg-color);
@@ -22,6 +28,11 @@ body {
     /* when primary navigation is visible, the content in the background won't scroll */
     overflow: hidden;
   }
+}
+
+.page__body {
+  flex: 1 0 auto;
+  min-width: 0;
 }
 
 h1, h2, h3, h4, h5, h6 {

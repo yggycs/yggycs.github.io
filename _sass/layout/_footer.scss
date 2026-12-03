@@ -15,6 +15,7 @@
 
   /* Keep the footer after the content in normal document flow. */
   position: static;
+  flex-shrink: 0;
   height: auto;
 
   -webkit-animation: intro 0.3s both;
